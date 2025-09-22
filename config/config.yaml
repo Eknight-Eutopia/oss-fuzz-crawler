@@ -1,0 +1,47 @@
+access_token: XXXXX
+log_level: DEBUG
+
+repo_path: ../oss-fuzz
+toml_path: test.toml
+
+fuzzer:
+  proj_keywords:
+    - fuzz
+    
+  filetypes:
+    - .c
+    - .cpp
+    - .cc
+    - .h
+    - .hpp
+    - .js
+    - .go
+    - .rs
+    - .rb
+    - .php
+    - .java
+    - .py
+
+seedtype:
+  - "image/jpg"
+  - "image/bmp"
+  - "image/png"
+  - "image/gif"
+  - "image/tiff"
+  - "image/jpeg"
+  - "image/heic"
+  - "image/x-icon"
+  - "image/vnd.ms-photo" # jxr
+  - "image/webp"
+  - "image/jpx" # jp2
+
+  - "image/apng"
+  - "image/avif"
+  - "image/vnd.dwg"
+  - "image/x-xcf"
+  - "image/x-canon-cr2"
+  - "image/vnd.adobe.photoshop" # psd
+
+
+sample_num: 1000
+accepted_num: 100
